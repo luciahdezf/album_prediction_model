@@ -2,7 +2,7 @@
 
 App interactiva en **Dash + Plotly** que compara, para cada canción, álbum y artista, las escuchas reales con las previsiones hechas **antes del estreno** (pre-release) y **después del estreno** (post-release).
 
-- **App desplegada:** _(pendiente: añadir aquí la URL de Render)_
+- **App desplegada:** https://pulso-musical.onrender.com/
 - **Datos:** panel de escuchas Music4All-Onion / LFM-2b (Last.fm), 2005-2020. La unidad son escuchas registradas en el panel, no streams comerciales.
 - **Documentación completa de la app:** [`APP_README.md`](APP_README.md), con pestañas, reglas, comprobaciones y fuentes.
 - **Propuesta inicial del proyecto:** [`README_propuesta.md`](README_propuesta.md)
@@ -44,4 +44,4 @@ python verificar_app.py    # 27 comprobaciones
    - **Start:** `gunicorn --timeout 600 app:server`
    - **Plan:** free
    - **Python:** 3.12.0
-3. Cuando el despliegue termine, copia la URL `https://….onrender.com` en este README.
+3. URL en producción: https://pulso-musical.onrender.com/
