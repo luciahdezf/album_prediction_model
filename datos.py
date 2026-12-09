@@ -81,21 +81,43 @@ CAT["album_key"] = CAT["artista"].fillna("") + "|||" + CAT["album"].fillna("")
 CAT = CAT.set_index("id", drop=False)
 PRED = pd.read_parquet(DIR / "predicciones.parquet")
 for c in ["modelo", "metodo", "horizonte", "estado", "cobertura_horizonte"]:
-    PRED[c] = PRED[c].astype(str)
+    # Categóricas con etiquetas de texto: ocupan mucho menos que cadenas sueltas.
+    if isinstance(PRED[c].dtype, pd.CategoricalDtype):
+        PRED[c] = PRED[c].cat.rename_categories(lambda x: str(x))
+    else:
+        PRED[c] = PRED[c].astype(str).astype("category")
 PRED = PRED.set_index("id").sort_index()
 MET = pd.read_parquet(DIR / "metricas.parquet")
+try:  # devuelve al sistema la memoria temporal de la lectura de parquet
+    import pyarrow as _pa
+    _pa.default_memory_pool().release_unused()
+except Exception:
+    pass
 MODELOS_CON_DATOS = [m for m in MODELOS if m == "observado" or m in set(PRED["modelo"].unique())]
 
 if (DIR / "series_diarias.parquet").exists():
     ORIGEN_SERIES = "series_diarias.parquet"
 else:
     ORIGEN_SERIES = "series_muestra.parquet"
-_S = pd.read_parquet(DIR / ORIGEN_SERIES)
-_S["id"] = _S["id"].astype(str)
-_S = _S.sort_values(["id", "dia"]).reset_index(drop=True)
-_S_IDS = _S["id"].to_numpy()
-_S_DIA = _S["dia"].to_numpy()
-_S_ESC = _S["escuchas"].to_numpy()
+# Carga ligera para caber en los 512 MB del plan gratuito de Render: la serie se guarda ya ordenada
+# con el id como entero (series_compacta.parquet + series_ids.parquet, generados desde series_diarias).
+if (DIR / "series_compacta.parquet").exists():
+    _T = pd.read_parquet(DIR / "series_compacta.parquet")
+    _CODIGO = {str(k): i for i, k in enumerate(pd.read_parquet(DIR / "series_ids.parquet")["id"])}
+    _S_IDS = _T["c"].to_numpy(np.int32)
+    _S_DIA = _T["dia"].to_numpy(np.int16)
+    _S_ESC = _T["escuchas"].to_numpy(np.int32)
+    del _T
+else:
+    _T = pd.read_parquet(DIR / ORIGEN_SERIES)
+    _T["id"] = _T["id"].astype(str)
+    _T = _T.sort_values(["id", "dia"]).reset_index(drop=True)
+    _u = _T["id"].unique()
+    _CODIGO = {k: i for i, k in enumerate(_u)}
+    _S_IDS = _T["id"].map(_CODIGO).to_numpy(np.int32)
+    _S_DIA = _T["dia"].to_numpy(np.int16)
+    _S_ESC = _T["escuchas"].to_numpy(np.int32)
+    del _T, _u
 
 
 @lru_cache(maxsize=4096)
@@ -103,7 +125,10 @@ def acumulado_serie(cid):
     """Array de 731 posiciones: acumulado exacto al cierre de cada día 0..730, o None si no hay serie."""
     if not bool(CAT.at[cid, "serie_diaria"]):
         return None
-    i0, i1 = np.searchsorted(_S_IDS, cid, "left"), np.searchsorted(_S_IDS, cid, "right")
+    c = _CODIGO.get(str(cid))
+    if c is None:
+        return None
+    i0, i1 = np.searchsorted(_S_IDS, c, "left"), np.searchsorted(_S_IDS, c, "right")
     v = np.zeros(731)
     np.add.at(v, _S_DIA[i0:i1], _S_ESC[i0:i1])
     return np.cumsum(v)
