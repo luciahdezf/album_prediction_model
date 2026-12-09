@@ -18,10 +18,11 @@ App interactiva en **Dash + Plotly** que compara, para cada canción, álbum y a
 | `datos_app/` | Datos ya preparados para la app (parquet, unos 15 MB). |
 | `preparar_datos_app.py` | Genera `datos_app/` desde la base SQLite del proyecto, que no está en el repositorio por su tamaño. |
 | `verificar_app.py` | 27 comprobaciones automáticas. La salida está en `verificacion_salida.txt`. |
-| `model/pre_release/` | XGBoost, MLP y comparativa (notebooks y `.py`), modelos entrenados y resultados (métricas, validación cruzada y bootstrap). |
-| `model/post_release/` | Actualización tras el estreno por cortes y horizontes, con selección en validación temporal. |
+| `data_exploration/` | Exploración y auditoría de los datos brutos, del SQLite de escuchas y de las etiquetas (notebooks y scripts). |
+| `model/pre_release/` | XGBoost, MLP y comparativa (notebooks y `.py`), modelos entrenados (`catboost_modelos/`, `xgboost_modelos/`, `mlp_modelos/`) y resultados (métricas, validación cruzada y bootstrap). |
+| `model/post_release/` | Actualización tras el estreno por cortes y horizontes, con selección en validación temporal (`config/` con los coeficientes guardados). |
 | `model/exposicion/` | Variables de exposición del panel para los modelos pre-release. |
-| `data_processing/` | Construcción y auditoría de etiquetas por horizonte (A) y validación de fechas de estreno (B). |
+| `data_processing/` | Unión de Music4All, escuchas diarias, etiquetas por horizonte, variables pre-release y validación de fechas de estreno (notebooks y scripts; subcarpetas A y B con las auditorías). |
 | `notebooks/` | Notebooks de Colab para abrir la app y regenerar los datos. |
 | `capturas/` | Capturas de las 5 pestañas. |
 | `Procfile`, `render.yaml`, `runtime.txt`, `requirements.txt` | Despliegue en Render con gunicorn. |

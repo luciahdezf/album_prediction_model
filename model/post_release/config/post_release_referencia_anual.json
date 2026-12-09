@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "corrida": "PROVISIONAL_2026-12-08_post_release_referencia_anual",
+  "corte_entrenamiento": "2017-06-14",
+  "mediana_anual_de_entrenamiento": 367.0,
+  "modelos": [
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "cohorte_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "log_r": 4.375757021660286
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "qr_obs_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "const": 4.8362818683157185,
+        "log_obs": 0.7434301872536865
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "qr_obs_artista_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "const": 4.459620106122287,
+        "log_obs": 0.7178190329277871,
+        "log_mediana_artista_365d": 0.06240492786159013,
+        "con_historial": 0.14993846753654694
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "cohorte_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "log_r": 4.454875697851007
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "qr_obs_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "const": 5.123964741536908,
+        "log_obs": 0.6501095877531535
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "qr_obs_artista_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "const": 4.725414963835405,
+        "log_obs": 0.6324122820775706,
+        "log_mediana_artista_365d": 0.07045413414187607,
+        "con_historial": 0.06606656141127232
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "cohorte_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "log_r": 4.137297476133946
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "qr_obs_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "const": 4.836282822193079,
+        "log_obs": 0.6478350637673108
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "qr_obs_artista_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "const": 4.3710139611856675,
+        "log_obs": 0.621105521960243,
+        "log_mediana_artista_365d": 0.08016290628581402,
+        "con_historial": 0.10632363598642769
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "cohorte_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "log_r": 2.6985658383652
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "qr_obs_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "const": 3.8814168443884918,
+        "log_obs": 0.6654428722782376
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "qr_obs_artista_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "const": 3.740957428747077,
+        "log_obs": 0.6697440257198419,
+        "log_mediana_artista_365d": 0.025534966432210204,
+        "con_historial": -0.06424931115821408
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "cohorte_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "log_r": 2.614959778036198
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "qr_obs_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "const": 4.151367873768884,
+        "log_obs": 0.6088723299819169
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "qr_obs_artista_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "const": 3.955204755822052,
+        "log_obs": 0.6091867131089761,
+        "log_mediana_artista_365d": 0.03968295327830318,
+        "con_historial": -0.09278829521046816
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "cohorte_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "log_r": 2.3248316063535928
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "qr_obs_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "const": 3.7387362517025116,
+        "log_obs": 0.6429133605960043
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "qr_obs_artista_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "const": 3.34084277055592,
+        "log_obs": 0.6405075051565365,
+        "log_mediana_artista_365d": 0.07517237283037748,
+        "con_historial": -0.08661127403928859
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "cohorte_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "log_r": 1.620158682179202
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "qr_obs_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "const": 2.884397179195017,
+        "log_obs": 0.7286390574816118
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "qr_obs_artista_todo",
+      "canciones_entreno": 7611,
+      "coeficientes": {
+        "const": 2.836866559135153,
+        "log_obs": 0.7358767336506293,
+        "log_mediana_artista_365d": 0.008761208289220335,
+        "con_historial": -0.11096181673611483
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "cohorte_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "log_r": 1.5413157419163923
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "qr_obs_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "const": 2.9957317282994698,
+        "log_obs": 0.7080895621288935
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "qr_obs_artista_limpio",
+      "canciones_entreno": 5897,
+      "coeficientes": {
+        "const": 2.9324332038713017,
+        "log_obs": 0.7169111111410993,
+        "log_mediana_artista_365d": 0.010714041458488754,
+        "con_historial": -0.10867240391565147
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "cohorte_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "log_r": 1.3173014896329391
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "qr_obs_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "const": 2.6390575432127035,
+        "log_obs": 0.7351054683228535
+      }
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "qr_obs_artista_reciente",
+      "canciones_entreno": 2816,
+      "coeficientes": {
+        "const": 2.5504563184385454,
+        "log_obs": 0.7258825572508343,
+        "log_mediana_artista_365d": 0.029597001224603403,
+        "con_historial": -0.06677567658397976
+      }
+    }
+  ],
+  "seleccion_validacion": [
+    {
+      "horizonte": "365",
+      "dia_corte": 1,
+      "metodo": "qr_obs_reciente"
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 7,
+      "metodo": "qr_obs_reciente"
+    },
+    {
+      "horizonte": "365",
+      "dia_corte": 30,
+      "metodo": "qr_obs_artista_reciente"
+    }
+  ]
+}
