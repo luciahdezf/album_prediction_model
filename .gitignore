@@ -1,0 +1,14 @@
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+docs/
+raw_data/
+*.sqlite
+*.db
+*.bz2
+*.tar
+.DS_Store
