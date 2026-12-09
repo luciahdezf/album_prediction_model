@@ -1,0 +1,5 @@
+universo,canciones,segundo_anio_completo
+fecha completa y en el panel,16167,11759
+con etiqueta 365d,15243,11759
+entrenamiento (fecha + 730 <= 2017-06-14),6089,6089
+test (fecha >= 2017-06-14 y fecha + 729 <= 2020-03-20),5670,1985
