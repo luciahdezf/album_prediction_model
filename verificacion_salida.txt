@@ -1,0 +1,29 @@
+OK    · Finesse acumulado día 6 · 438.0
+OK    · Finesse acumulado día 7 · 477.0
+OK    · Mejor modelo antes del estreno por hito · {'1': 'catboost_ambos', '7': 'catboost_ambos', '30': 'catboost_exposicion', '180': 'catboost_ambos', '365': 'catboost_exposicion', 'L': 'mediana_global'}
+OK    · Finesse 1 semana: previsto el día 6 y real el día 7
+OK    · Finesse 1 año: previsión del día 1 el día 6 y del día 7 el día 7 · 2.949 -> 2.264
+OK    · Finesse antes del estreno a 1 año = CatBoost ajustado por exposición (1.773)
+OK    · Finesse antes del estreno a 1 semana = CatBoost artista + canción (317)
+OK    · Finesse segundo año: aún no empieza el día 7
+OK    · Buscador: «iridescence» encuentra el álbum
+OK    · Buscador: «finesse drake» encuentra la canción
+OK    · iridescence día 30: real del álbum = suma de canciones (8.719) · 8.719
+OK    · iridescence: CASH (otra fecha) queda aparte
+OK    · iridescence antes del estreno a 1 año = suma del mejor modelo (11.809)
+OK    · BROCKHAMPTON 1 año: 50 canciones, 64.056 escuchas, 35 de 36 superan lo esperado
+OK    · BROCKHAMPTON: lanzamientos en orden de fecha del álbum
+OK    · MAE catboost_ambos 30 d · 114.331
+OK    · MAE catboost_exposicion 365 d · 365.309
+OK    · MAE xgboost_ambos 180 d · 296.908
+OK    · MAE mlp_ambos 1 d · 12.760
+OK    · MAE post-release 365 d corte 1 · 360.107
+OK    · MAE post-release 365 d corte 7 · 248.688
+OK    · MAE post-release 365 d corte 30 · 183.483
+OK    · MAE post-release 365 d corte 180 · 62.491
+OK    · MAE post-release L d corte 365 · 104.119
+OK    · MAE recalculado desde predicciones.parquet = MAE guardado · 80 filas, dif. máx. 1.24e-04
+OK    · Ninguna escucha posterior al día elegido entra en la línea real
+OK    · La fecha del catálogo limita el día: Finesse el 5-7-2018 tiene 7 días
+
+TODO CORRECTO

@@ -1,0 +1,176 @@
+{
+  "entradas": {
+    "catalogo": "/content/drive/MyDrive/TFG BA/processed_data/dataset_pre_release.csv",
+    "A3": "/content/drive/MyDrive/TFG BA/bloque_A_horizontes/modelled_data/A3_recuento_independiente.csv",
+    "post_release": [
+      "/content/drive/MyDrive/TFG BA/modelling/post_release/horizontes_provisional_2026-12-08/predicciones_por_cancion_h1.csv",
+      "/content/drive/MyDrive/TFG BA/modelling/post_release/horizontes_provisional_2026-12-08/predicciones_por_cancion_h180.csv",
+      "/content/drive/MyDrive/TFG BA/modelling/post_release/horizontes_provisional_2026-12-08/predicciones_por_cancion_h30.csv",
+      "/content/drive/MyDrive/TFG BA/modelling/post_release/horizontes_provisional_2026-12-08/predicciones_por_cancion_h365.csv",
+      "/content/drive/MyDrive/TFG BA/modelling/post_release/horizontes_provisional_2026-12-08/predicciones_por_cancion_h7.csv",
+      "/content/drive/MyDrive/TFG BA/modelling/post_release/horizontes_provisional_2026-12-08/predicciones_por_cancion_hL.csv"
+    ],
+    "pre_release": [
+      "/content/drive/MyDrive/TFG BA/modelled_data/predicciones_catboost_pre_release.csv",
+      "/content/drive/MyDrive/TFG BA/modelled_data/predicciones_xgboost_pre_release.csv.gz",
+      "/content/drive/MyDrive/TFG BA/modelled_data/predicciones_mlp_pre_release.csv.gz",
+      "/content/drive/MyDrive/TFG BA/modelled_data/predicciones_baseline_pre_release.csv",
+      "/content/drive/MyDrive/TFG BA/modelled_data/predicciones_baseline_pre_release.csv",
+      "mediana de etiquetas de entrenamiento (catálogo)",
+      "mediana de etiquetas de entrenamiento (catálogo)",
+      "mediana de etiquetas de entrenamiento (catálogo)",
+      "mediana de etiquetas de entrenamiento (catálogo)",
+      "mediana de etiquetas de entrenamiento (catálogo)",
+      "/content/drive/MyDrive/TFG BA/bloque_D_exposicion/modelled_data/D5_predicciones_exposicion.csv.gz"
+    ],
+    "sqlite": "/content/escuchas_diarias.sqlite"
+  },
+  "recuentos": {
+    "catalogo_ids": 109269,
+    "con_fecha_completa": 26751,
+    "con_fecha_y_en_panel": 16167,
+    "segundo_anio_completo": 11759,
+    "particiones": {
+      "1": {
+        "no_usada": 93927,
+        "entrenamiento": 9774,
+        "test": 5568
+      },
+      "7": {
+        "no_usada": 93962,
+        "entrenamiento": 9739,
+        "test": 5568
+      },
+      "30": {
+        "no_usada": 94138,
+        "entrenamiento": 9565,
+        "test": 5566
+      },
+      "180": {
+        "no_usada": 94954,
+        "entrenamiento": 8758,
+        "test": 5557
+      },
+      "365": {
+        "no_usada": 96189,
+        "entrenamiento": 7611,
+        "test": 5469
+      },
+      "L": {
+        "no_usada": 101195,
+        "entrenamiento": 6089,
+        "test": 1985
+      }
+    },
+    "mediana_global": {
+      "1": 2.0,
+      "7": 18.0,
+      "30": 58.0,
+      "180": 207.0,
+      "365": 367.0
+    },
+    "predicciones_filas": 380075,
+    "predicciones_ids": 5670,
+    "predicciones_por_modelo": {
+      "catboost_ambos": {
+        "filas": 28350,
+        "ids": 5670
+      },
+      "catboost_artista": {
+        "filas": 27728,
+        "ids": 5568
+      },
+      "catboost_cancion": {
+        "filas": 27728,
+        "ids": 5568
+      },
+      "catboost_exposicion": {
+        "filas": 11035,
+        "ids": 5566
+      },
+      "mediana_artista_nov": {
+        "filas": 11136,
+        "ids": 5568
+      },
+      "mediana_global": {
+        "filas": 34020,
+        "ids": 5670
+      },
+      "mlp_ambos": {
+        "filas": 27728,
+        "ids": 5568
+      },
+      "mlp_artista": {
+        "filas": 27728,
+        "ids": 5568
+      },
+      "mlp_cancion": {
+        "filas": 27728,
+        "ids": 5568
+      },
+      "post_release": {
+        "filas": 73710,
+        "ids": 5670
+      },
+      "xgboost_ambos": {
+        "filas": 27728,
+        "ids": 5568
+      },
+      "xgboost_artista": {
+        "filas": 27728,
+        "ids": 5568
+      },
+      "xgboost_cancion": {
+        "filas": 27728,
+        "ids": 5568
+      }
+    },
+    "series_origen": "series_diarias.parquet",
+    "series_filas": 4433158,
+    "canciones_con_serie_diaria": 16167,
+    "canciones_con_previsiones": 5670,
+    "canciones_con_serie_y_previsiones": 5670
+  },
+  "comprobaciones": {
+    "metricas_recalculadas": 80,
+    "max_dif_mae_recalculado": 0.00012444942510114743,
+    "sqlite_cobertura": [
+      [
+        "2005-02-14",
+        "2020-03-20"
+      ]
+    ],
+    "series_ids_comparados": {
+      "1": 15342,
+      "7": 15342,
+      "30": 15340,
+      "180": 15331,
+      "365": 15243,
+      "L": 11759
+    },
+    "series_discrepancias_vs_etiquetas": {
+      "1": 0,
+      "7": 0,
+      "30": 0,
+      "180": 0,
+      "365": 0,
+      "L": 0
+    }
+  },
+  "avisos": [
+    "en_panel derivado de A3 (el catálogo no trae en_panel_music4all_onion)."
+  ],
+  "unidad": "escuchas registradas en el panel Music4All-Onion/LFM-2b (Last.fm)",
+  "corte_entrenamiento_test": "2017-06-14",
+  "panel": [
+    "2005-02-14",
+    "2020-03-20"
+  ],
+  "tamanos_bytes": {
+    "catalogo.parquet": 4490790,
+    "metricas.parquet": 14632,
+    "predicciones.parquet": 4336274,
+    "series_diarias.parquet": 6206725,
+    "series_muestra.parquet": 17964
+  }
+}
